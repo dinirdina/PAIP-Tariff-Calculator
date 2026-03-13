@@ -4,7 +4,7 @@ from pathlib import Path
 
 st.set_page_config(
     page_title="PAIP Water Bill Calculator",
-    page_icon="💧",
+    page_icon= "logo_paip.png",
     layout="centered"
 )
 
@@ -722,3 +722,4 @@ with main_pane:
             ),
             unsafe_allow_html=True
         )
+
